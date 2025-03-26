@@ -1,3 +1,3 @@
 # this is first page 
 
-[[initaial page]]
+goto [[Home]]
